@@ -1,14 +1,14 @@
 {
-  "display_name": "JavaScript 26.13.1, Jasmine 7.0.0",
+  "display_name": "JavaScript 26.14.0, Jasmine 7.0.0",
   "language": [
     "JavaScript",
-    "26.13.1"
+    "26.14.0"
   ],
   "test_framework": [
     "Jasmine",
     "7.0.0"
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/javascript_node_jasmine:f5a5ed5@sha256:d3a5b9bc9baadb2c6f279b42d367a629cc4d29cc8943d739646aa33aa0a90961",
+  "image_name": "ghcr.io/cyber-dojo-languages/javascript_node_jasmine:c2f1243@sha256:8c36c135e9fe2b059191eb748e6c2e9d7d0ea5036517e5c4a457976a2b805d4f",
   "visible_filenames": [
     "hiker-spec.js",
     "hiker.js",
